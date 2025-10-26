@@ -1,0 +1,12 @@
+name = "webhook-to-hivemq"
+main = "src/index.ts"
+compatibility_date = "2025-10-01"
+
+[vars]
+HIVEMQ_WS_URL = "wss://<your-hivemq-host>/mqtt"
+TOPIC_DEFAULT = "stackchan/events"
+QOS_DEFAULT = "0"
+RETAIN_DEFAULT = "false"
+
+[env.production.vars]
+TOPIC_DEFAULT = "stackchan/events/prod"
